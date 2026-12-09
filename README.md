@@ -1,3 +1,6 @@
+> ### ⬇️ [Download Latest Release (.ZIP)](https://github.com/meardj/roland-dj707m-djay-pro/releases/download/v1.0/DJ.Mear.-.Roland.DJ-707M.v1.0.zip)
+> Click the link above to immediately download the mapping, Python helpers, and setup guide.
+
 # DJ Mear’s Roland DJ-707M mapping for djay Pro
 
 **Version 1.0 · By DJ Mear · macOS**
