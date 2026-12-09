@@ -1,5 +1,5 @@
 > ### ⬇️ [Download Latest Release (.ZIP)](https://github.com)
-> Click the link above, then download **`DJ Mear - Roland DJ-707M v1.0.zip`** under **Assets**.
+> Click the link above, then download **`DJ.Mear.-.Roland.DJ-707M.v1.0.zip`** under **Assets**.
 
 
 # DJ Mear’s Roland DJ-707M mapping for djay Pro
